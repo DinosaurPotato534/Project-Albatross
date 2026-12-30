@@ -14,7 +14,7 @@ We wanted to explore the idea of multi-hour flight using solar power. Most rc pl
 ### Pontoons
 The pontoon mechanism works by having two hollow 3D printed hulls swing out when landing. The reason we decided to put them on a swinging mechanism was that it would greatly reduce drag, and in turn air resistance. Just based on frontal area that's around a 25% increase in efficiency. They will be driven by a motor that will winch it up or down.
 ![side](renders/side.png)
-![side2](assets/side-pontoons.png)
+![side2](renders/side-pontoons.png)
 
 ### Solar Panels
 The solar panels just sit on the wing and will be wired to an MPPT board. They each generate around 3.5W in full sun, and there will be 17. It should be enough to sustain flight, but it will almost never get perfect lighting, so we will see. These sit on a 90in wing that has an 7in chord (not including the ailerons). Panels measure 125mm, so roughly 5in.
